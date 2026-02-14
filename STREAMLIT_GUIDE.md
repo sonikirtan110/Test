@@ -8,7 +8,6 @@ The **Streamlit Web UI** for OCR Barcode Detector is now active and ready to use
 
 ### Automatic (Recommended)
 A browser window should open automatically at: **http://localhost:8501**
-
 ### Manual
 If not opened automatically, visit: **http://localhost:8501** in your web browser
 
