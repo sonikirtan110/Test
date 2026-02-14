@@ -1,7 +1,6 @@
 # OCR Barcode Detector 📦
 
 A professional-grade optical character recognition (OCR) barcode detection system with multiple detection methods, web interface, and comprehensive testing capabilities.
-
 ## ✅ Accuracy Metrics
 
 | Metric | Value |
